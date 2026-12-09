@@ -1,6 +1,22 @@
 <!doctype html>
 <html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI Infra 扩展 · 机器人端侧推理</title>
+<meta name="description" content="同一个 VLA 放到机器人身上：一次只有一个请求、必须准时、电和散热有限、网会断。从这些约束讲起，看懂 Jetson Orin / Thor 的容量、带宽和打折后的算力，不跑代码先估出最快多少 Hz，再走过量化、TensorRT 与 CUDA Graph、异步推理与动作块衔接、功耗与端云分工，最后把一个 π0 级 VLA 装上机器人。共 8 章，每章配一个动画。">
+<link rel="canonical" href="https://wikieden.github.io/robot-edge-inference/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="AI Infra 扩展 · 机器人端侧推理">
+<meta property="og:description" content="同一个 VLA 放到机器人身上：一次只有一个请求、必须准时、电和散热有限、网会断。从这些约束讲起，看懂 Jetson Orin / Thor 的容量、带宽和打折后的算力，不跑代码先估出最快多少 Hz，再走过量化、TensorRT 与 CUDA Graph、异步推理与动作块衔接、功耗与端云分工，最后把一个 π0 级 VLA 装上机器人。共 8 章，每章配一个动画。">
+<meta property="og:url" content="https://wikieden.github.io/robot-edge-inference/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/robot-edge-inference/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Infra 扩展 · 机器人端侧推理">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/robot-edge-inference/og.png">
+<meta name="twitter:title" content="AI Infra 扩展 · 机器人端侧推理">
+<meta name="twitter:description" content="同一个 VLA 放到机器人身上：一次只有一个请求、必须准时、电和散热有限、网会断。从这些约束讲起，看懂 Jetson Orin / Thor 的容量、带宽和打折后的算力，不跑代码先估出最快多少 Hz，再走过量化、TensorRT 与 CUDA Graph、异步推理与动作块衔接、功耗与端云分工，最后把一个 π0 级 VLA 装上机器人。共 8 章，每章配一个动画。">
 <script>(function(){try{var d=document.documentElement,t=localStorage.getItem("ab-theme"),f=localStorage.getItem("ab-fs");if(t)d.dataset.theme=t;if(f)d.dataset.fs=f}catch(e){}})();</script>
 <style>:root{--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",sans-serif;--serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;--mono:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace}
 :root{--bg:#f7f5ef;--fg:#1c1b19;--mute:#6b665c;--line:#e2dccf;--card:#fffdf8;--acc:#a8432a;--acc2:#2b5f8a;--code:#efebe1;--quote:#f1ece0;--fs:16px}
