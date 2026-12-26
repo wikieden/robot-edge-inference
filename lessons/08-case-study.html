@@ -394,10 +394,10 @@ tegrastats --interval 500 # 每 0.5 s 打印内存、CPU / GPU 占用、功率�
 <h3 id="_10">代码对照：把本章的数字用代码算一遍</h3>
 <blockquote>
 <p>纯 Python，不需要安装任何库。代码在仓库本地 <code>ai-infra-edge/solutions/chapter-code/ch08_case_study.py</code>，配套测试 <code>tests/test_chapters.py::test_ch08</code>，notebook 在 <code>notebooks/ch08_case_study.ipynb</code>。Mac 上直接能跑，不需要 GPU：</p>
-<p><code>bash  
-cd ai-infra-edge/solutions/chapter-code  
-uv run python ch08_case_study.py   # 一步一步打印  
-uv run pytest tests/test_chapters.py -k ch08</code></p>
+<pre><code class="language-bash">cd ai-infra-edge/solutions/chapter-code
+uv run python ch08_case_study.py   # 一步一步打印
+uv run pytest tests/test_chapters.py -k ch08
+</code></pre>
 </blockquote>
 <p><strong>讲义 ↔ 代码</strong>（π0 的结构来自论文；利用率 40%、816 个 token、Thor FP8 稠密按 FP4 稀疏的 1/4、预留 3 GB 是假设）：</p>
 <table>

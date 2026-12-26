@@ -352,10 +352,10 @@ TensorRT 砍一半，Graph 收尾剩不多；<br />
 <h3 id="_9">代码对照：把本章的数字用代码算一遍</h3>
 <blockquote>
 <p>纯 Python，不需要安装任何库。代码在仓库本地 <code>ai-infra-edge/solutions/chapter-code/ch05_inference_engines.py</code>，配套测试 <code>tests/test_chapters.py::test_ch05</code>，notebook 在 <code>notebooks/ch05_inference_engines.ipynb</code>。Mac 上直接能跑，不需要 GPU（讲解里的 TensorRT、CUDA Graph 写法要在 NVIDIA GPU 上跑 <code>[GPU]</code>）：</p>
-<p><code>bash  
-cd ai-infra-edge/solutions/chapter-code  
-uv run python ch05_inference_engines.py   # 一步一步打印  
-uv run pytest tests/test_chapters.py -k ch05</code></p>
+<pre><code class="language-bash">cd ai-infra-edge/solutions/chapter-code
+uv run python ch05_inference_engines.py   # 一步一步打印
+uv run pytest tests/test_chapters.py -k ch05
+</code></pre>
 </blockquote>
 <p><strong>讲义 ↔ 代码</strong>（Thor 的数来自 GR00T 2 白皮书 Fig. 19；5 µs、2000 个 kernel 是编的）：</p>
 <table>

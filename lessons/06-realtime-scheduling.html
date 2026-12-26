@@ -385,10 +385,10 @@ L \le g \times H \times \Delta t
 <h3 id="_10">代码对照：把本章的数字用代码算一遍</h3>
 <blockquote>
 <p>纯 Python，不需要安装任何库。代码在仓库本地 <code>ai-infra-edge/solutions/chapter-code/ch06_realtime_scheduling.py</code>，配套测试 <code>tests/test_chapters.py::test_ch06</code>，notebook 在 <code>notebooks/ch06_realtime_scheduling.ipynb</code>。Mac 上直接能跑，不需要 GPU：</p>
-<p><code>bash  
-cd ai-infra-edge/solutions/chapter-code  
-uv run python ch06_realtime_scheduling.py   # 一步一步打印  
-uv run pytest tests/test_chapters.py -k ch06</code></p>
+<pre><code class="language-bash">cd ai-infra-edge/solutions/chapter-code
+uv run python ch06_realtime_scheduling.py   # 一步一步打印
+uv run pytest tests/test_chapters.py -k ch06
+</code></pre>
 </blockquote>
 <p><strong>讲义 ↔ 代码</strong>（73 ms、25 步、50 Hz、g = 0.7 来自论文；300 ms 和时延预算各项是编的）：</p>
 <table>
